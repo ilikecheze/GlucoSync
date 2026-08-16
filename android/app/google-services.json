@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "211622866294",
+    "project_id": "glucosync-1b4bf",
+    "storage_bucket": "glucosync-1b4bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211622866294:android:41289c182140a489c19e57",
+        "android_client_info": {
+          "package_name": "com.example.glucosync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw5q3JouF7JZxFxspTlWc3m0b8ZHPW69k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

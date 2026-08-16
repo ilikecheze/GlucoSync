@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "glucosync-1b4bf",
+          "appId": "1:211622866294:android:41289c182140a489c19e57",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "glucosync-1b4bf",
+          "configurations": {
+            "android": "1:211622866294:android:41289c182140a489c19e57",
+            "ios": "1:211622866294:ios:ded6bf447a6fca07c19e57"
+          }
+        }
+      }
+    }
+  }
+}
